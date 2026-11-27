@@ -3,7 +3,7 @@
   "name": "io.github.theluckystrike/address-to-census-tract-mcp",
   "title": "Address to Census Tract MCP",
   "description": "US address to census tract, block group, county FIPS and districts, from the Census Geocoder.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository": {
     "url": "https://github.com/theluckystrike/address-to-census-tract-mcp",
     "source": "github"
@@ -13,5 +13,6 @@
       "type": "streamable-http",
       "url": "https://address-to-census-tract-mcp.lipmichal.workers.dev/mcp"
     }
-  ]
+  ],
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/address-to-census-tract-mcp/"
 }
